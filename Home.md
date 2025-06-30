@@ -5,4 +5,4 @@ whyymca
 
 [umm](/more test)
 
-[[waa|more-test]]
+[wa](more%20test.md)
