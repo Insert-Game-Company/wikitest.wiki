@@ -5,4 +5,4 @@ whyymca
 
 [umm](/more test)
 
-[[more test|workmaby]]
+[[more_test|workmaby]]
