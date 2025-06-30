@@ -3,4 +3,4 @@ Doc test page for derout
 
 whyymca
 
-[umm](more test)
+[umm](/more test)
